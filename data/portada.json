@@ -1,0 +1,31 @@
+{
+ "nota": "Fotos de fondo de los tres bloques de la portada. En cada visita sale una al azar de cada lista. Para fijar una foto, deja solo esa.",
+ "sectores": {
+  "hospitality": [
+   "pp-piscina",
+   "amb-fachada",
+   "pp-entrada",
+   "ter-vestibulo",
+   "bristol-f21",
+   "pres-recepcion"
+  ],
+  "bar-restaurant": [
+   "exotico-barra",
+   "exotico-lounge",
+   "exotico-sala",
+   "phil-sala",
+   "nilah-terraza",
+   "exotico-rotulo"
+  ],
+  "leisure": [
+   "campo-plaza",
+   "ozone-bolera",
+   "ozb-neon",
+   "ozb-arcade",
+   "campo-arcade",
+   "zgz-streetfood",
+   "xm-barcade",
+   "kart-exterior"
+  ]
+ }
+}
